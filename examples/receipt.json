@@ -1,0 +1,20 @@
+{
+  "signature": "3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+  "owner": "DevFFyNWxZPtYLpEjzUnN1PFc9Po6PH7eZCi9f3tTkTw",
+  "slot": 391988761,
+  "block_time": 1767818876,
+  "tokens": [
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount": "0.05",
+      "decimals": 6,
+      "symbol": "USDC",
+      "quote": {
+        "usd": "0.9998386083071927",
+        "timestamp": 1767816000
+      },
+      "estimated_usd": "0.049991930415359635",
+      "price_state": "available"
+    }
+  ]
+}

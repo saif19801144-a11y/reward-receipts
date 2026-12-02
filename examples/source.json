@@ -1,0 +1,18 @@
+{
+  "signature": "3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+  "owner": "DevFFyNWxZPtYLpEjzUnN1PFc9Po6PH7eZCi9f3tTkTw",
+  "source": "https://explorer.solana.com/tx/3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+  "amount": "0.05",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "block_time": 1767818876,
+  "block_time_utc": "2026-01-07T20:47:56Z",
+  "slot": 391988761,
+  "amount_raw": "50000",
+  "decimals": 6,
+  "network": "solana-mainnet-beta",
+  "documentation": "https://solana.com/developers/docs/payments/interacting-with-solana",
+  "rpc_endpoint": "https://api.mainnet-beta.solana.com",
+  "commitment": "finalized",
+  "encoding": "jsonParsed",
+  "note": "Public documentation example. This payment does not belong to the user."
+}
